@@ -50,6 +50,6 @@ assessments and academic results.
 
 ## 5. Approval
 
-- Reviewed by: Pending
-- Approved by: Pending
-- Approval date: Pending
+- Reviewed by: Project Manager
+- Approved by: Project Manager
+- Approval date: 09/12/2026
