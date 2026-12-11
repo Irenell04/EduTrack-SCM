@@ -5,7 +5,7 @@
 - Project: EduTrack
 - Configuration Item ID: CI-001
 - Version: 1.0.0
-- Status: Approved
+- Status: Draft
 
 ## 1. Introduction
 
@@ -50,6 +50,6 @@ assessments and academic results.
 
 ## 5. Approval
 
-- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approval date: 11/12/2026
+- Reviewed by: Project Manager
+- Approved by: Project Manager
+- Approval date: 09/12/2026
