@@ -5,7 +5,7 @@
 - CI ID: CI-005
 - Configuration Item: Software Design Document
 - Version: 1.0.0
-- Status: Draft
+- Status: Approved
 - Responsible Role: System / Security Architect
 
 ## 1. Introduction
@@ -145,6 +145,6 @@ The following security controls are proposed:
 
 ## 10. Approval
 
-- Reviewed by: Pending
-- Approved by: Pending
-- Approval date: Pending
+- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approval date: 11/12/2026
