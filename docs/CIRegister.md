@@ -15,14 +15,16 @@
 | CI-003 | Entity Relationship Diagram | docs/ERD.md | 1.0.0 | Architect | Baselined |
 | CI-004 | UML Use Case Diagram | docs/UseCase.md | 1.0.0 | Architect | Baselined |
 | CI-005 | Software Design Document | docs/SDD.md | 1.0.0 | Architect | Baselined |
-| CI-006 | Authentication Module | src/login.py | 1.0.0 | Lead Developer | Planned |
-| CI-007 | Portfolio Module | src/portfolio.py | 1.0.0 | Lead Developer | Planned |
-| CI-008 | Assessment Module | src/assessment.py | 1.0.0 | Lead Developer | Planned |
-| CI-009 | Database Script | database/database.sql | 1.0.0 | Lead Developer | Planned |
-| CI-010 | System Configuration | config/config.json | 1.0.0 | Lead Developer | Planned |
-| CI-011 | Test Cases | tests/TestCases.md | 1.0.0 | QA Lead | Planned |
-| CI-012 | Release Notes | releases/ReleaseNotes.md | 1.0.0 | Configuration Manager | Planned |
-| CI-013 | Academic Results Module | src/results.py | 1.0.0 | Lead Developer | Planned |
+| CI-006 | Authentication Module | src/login.py | 1.0.0 | Lead Developer | Verified |
+| CI-007 | Portfolio Module | src/portfolio.py | 1.0.0 | Lead Developer | Verified |
+| CI-008 | Assessment Module | src/assessment.py | 1.0.0 | Lead Developer | Verified |
+| CI-009 | Database Script | database/database.sql | 1.0.0 | Lead Developer | Reviewed |
+| CI-010 | System Configuration | config/config.json | 1.0.0 | Lead Developer | Reviewed |
+| CI-011 | Test Cases and Results | tests/TestCases.md | 1.0.0 | QA Lead | Completed |
+| CI-012 | Release Notes | releases/ReleaseNotes.md | 1.0.0 | Configuration Manager | Pending Approval |
+| CI-013 | Academic Results Module | src/results.py | 1.0.0 | Lead Developer | Verified |
+| CI-014 | Automated Test Script | tests/test_edutrack.py | 1.0.0 | QA Lead | Verified |
+| CI-015 | GitHub Actions CI Pipeline | .github/workflows/ci.yml | 1.0.0 | QA Lead | Verified |
 
 ## 3. Naming Convention
 
@@ -40,7 +42,7 @@
 |---|---|---|
 | Requirement Baseline | v1.0.0-req | Established |
 | Design Baseline | v1.0.0-des | Established |
-| Product Baseline | v1.0.0-prod | Pending |
+| Product Baseline | v1.0.0-prod | Pending Approval |
 
 ## 5. Configuration Control
 
