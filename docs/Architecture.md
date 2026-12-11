@@ -5,7 +5,7 @@
 - CI ID: CI-002
 - Configuration Item: Architecture Diagram
 - Version: 1.0.0
-- Status: Draft
+- Status: Approved
 - Responsible Role: System / Security Architect
 
 ## 1. Architecture Overview
@@ -92,6 +92,6 @@ and academic results in a relational database.
 
 ## 6. Approval
 
-- Reviewed by: Pending
-- Approved by: Pending
-- Approval date: Pending
+- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approval date: 11/12/2026
