@@ -11,10 +11,10 @@
 | CI ID | Configuration Item | File Path | Version | Owner | Status |
 |---|---|---|---|---|---|
 | CI-001 | Software Requirements Specification | docs/SRS.md | 1.0.0 | Lead Developer | Baselined |
-| CI-002 | Architecture Diagram | docs/Architecture.md | 1.0.0 | Architect | Approved |
-| CI-003 | Entity Relationship Diagram | docs/ERD.md | 1.0.0 | Architect | Approved |
-| CI-004 | UML Use Case Diagram | docs/UseCase.md | 1.0.0 | Architect | Approved |
-| CI-005 | Software Design Document | docs/SDD.md | 1.0.0 | Architect | Approved |
+| CI-002 | Architecture Diagram | docs/Architecture.md | 1.0.0 | Architect | Baselined |
+| CI-003 | Entity Relationship Diagram | docs/ERD.md | 1.0.0 | Architect | Baselined |
+| CI-004 | UML Use Case Diagram | docs/UseCase.md | 1.0.0 | Architect | Baselined |
+| CI-005 | Software Design Document | docs/SDD.md | 1.0.0 | Architect | Baselined |
 | CI-006 | Authentication Module | src/login.py | 1.0.0 | Lead Developer | Planned |
 | CI-007 | Portfolio Module | src/portfolio.py | 1.0.0 | Lead Developer | Planned |
 | CI-008 | Assessment Module | src/assessment.py | 1.0.0 | Lead Developer | Planned |
@@ -39,7 +39,7 @@
 | Baseline | Tag | Status |
 |---|---|---|
 | Requirement Baseline | v1.0.0-req | Established |
-| Design Baseline | v1.0.0-des | Pending |
+| Design Baseline | v1.0.0-des | Established |
 | Product Baseline | v1.0.0-prod | Pending |
 
 ## 5. Configuration Control
