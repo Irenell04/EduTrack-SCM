@@ -5,7 +5,7 @@
 - CI ID: CI-004
 - Configuration Item: UML Use Case Diagram
 - Version: 1.0.0
-- Status: Draft
+- Status: Approved
 - Responsible Role: System / Security Architect
 
 ## 1. Overview
@@ -85,6 +85,6 @@ flowchart LR
 
 ## 7. Approval
 
-- Reviewed by: Pending
-- Approved by: Pending
-- Approval date: Pending
+- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
+- Approval date: 11/12/2026
