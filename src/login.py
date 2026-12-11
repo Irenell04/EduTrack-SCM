@@ -30,7 +30,7 @@ def login(email, password):
     if user is None:
         return "Invalid email or password"
 
-    if user["password_hash"] == hash_password(password):
+    if user["password_hash"] == hash_password(password.upper()):
         return "Login successful"
 
     return "Invalid email or password"
