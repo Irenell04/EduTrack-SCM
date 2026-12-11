@@ -8,7 +8,7 @@
 - Proposed Baseline: v1.0.0-prod
 - Release Type: Initial Product Release
 - Prepared by: Configuration Manager
-- Status: Pending Final Approval
+- Status: Approved for Release
 
 ## 1. Release Overview
 
@@ -75,5 +75,9 @@ Request and approval process.
 
 - Configuration Manager: Idzham Danial
 - QA Verification: Completed
-- Project Manager Approval: Pending
+- Project Manager: Nadhira
+- Project Manager Approval: Approved
+- Approval Date: 11 December 2026
+- Approval Evidence: GitHub Pull Request #6
+- Release Date: Pending Baseline Establishment
 - Release Date: Pending
