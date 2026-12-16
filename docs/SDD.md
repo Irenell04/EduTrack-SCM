@@ -5,7 +5,7 @@
 - CI ID: CI-005
 - Configuration Item: Software Design Document
 - Version: 1.1.0
-- Status: Revised - Pending Review
+- Status: Approved
 - Responsible Role: System / Security Architect
 
 ## 1. Introduction
@@ -152,9 +152,11 @@ The following security controls are proposed:
 | FR005 | Results Management | src/results.py |
 | FR006 | Results Management and PDF Export | src/results.py |
 
-## 10. Approval
+## Approval
 
-- Reviewed by: Pending review
-- Approved by: Pending approval
-- Approval date: Pending
+- Reviewed By: System/Security Architect
+- Approved By: Project Manager
+- Approval Date: 16 December 2026
+- Approval Status: Approved
 - Related Change Request: CR-002
+- Approval Evidence: Pull Request #10
