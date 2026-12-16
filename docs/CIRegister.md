@@ -27,6 +27,7 @@
 | CI-015 | GitHub Actions CI Pipeline | .github/workflows/ci.yml | 1.0.0 | QA Lead | Baselined |
 | CI-016 | Change Status Tracking Log | docs/ChangeLog.md | 1.0.0 | Project Manager | Created |
 | CI-017 | Requirements Traceability Matrix | docs/RTM.md | 1.0.0 | Configuration Manager | Created |
+| CI-018 | Configuration Status Accounting Report | docs/CSAReport.md | 1.1.0 | Configuration Manager | Draft |
 
 ## 3. Naming Convention
 
