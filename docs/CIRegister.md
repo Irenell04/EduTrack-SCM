@@ -56,22 +56,23 @@ process.
 | CR ID | Change Description | Affected CIs | Version Changes | Verification Evidence | Status |
 |---|---|---|---|---|---|
 | CR-001 | Fix Login Authentication Bug | CI-006, CI-011, CI-014 | CI-006 retained at 1.0.0; CI-011 and CI-014 updated to 1.0.1 | PR #8, Workflow #12, 14/14 Passed | Closed |
-| CR-002 | Add PDF Export Feature | CI-001, CI-004, CI-005, CI-010, CI-011, CI-013, CI-014 | Updated to 1.1.0 | PR #10, Workflow #16 and #26 | Verified - Pending Closure |
-| CR-003 | Optimize Database Query Performance | CI-009, CI-011, CI-014 | CI-009 updated to 1.0.1; CI-011 and CI-014 reconciled to 1.1.0 | PR #12, Workflow #18, #24 and #26 | Verified - Pending Closure |
+| CR-002 | Add PDF Export Feature | CI-001, CI-004, CI-005, CI-010, CI-011, CI-013, CI-014 | Updated to 1.1.0 | PR #10, Workflow #16 and #26 | Closed |
+| CR-003 | Optimize Database Query Performance | CI-009, CI-011, CI-014 | CI-009 updated to 1.0.1; CI-011 and CI-014 reconciled to 1.1.0 | PR #12, Workflow #18, #24 and #26 | Closed |
 
 ### Configuration Status Update
 
 - Update Date: 16 December 2026
 - Updated By: Configuration Manager
 - Target Release: v1.1.0
-- Latest Verification: Workflow #26
+- Verification Evidence: Workflow #26
 - Regression Testing Result: 20/20 Passed
 - Existing Product Baseline: v1.0.0-prod (Unchanged)
 
-CR-002 and CR-003 have been successfully
-integrated and verified in the develop branch.
+CR-001, CR-002 and CR-003 have been successfully
+implemented, verified and formally closed.
 
 All affected configuration items have been
 updated in the CI Register.
 
-Both change requests are pending formal closure.
+The approved changes are scheduled for
+release v1.1.0.
