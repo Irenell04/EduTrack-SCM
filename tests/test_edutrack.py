@@ -1,9 +1,12 @@
 # Project: EduTrack
 # CI ID: CI-014
-# Version: 1.0.0
+# Version: 1.0.2
+# Change Request: CR-001, CR-003
 # Responsible Role: QA Lead
 
 import unittest
+import sqlite3
+from pathlib import Path
 
 from src.login import login, logout
 from src.portfolio import (
@@ -125,6 +128,44 @@ class TestEduTrack(unittest.TestCase):
             login("student@example.com", "STUDENT123"),
             "Invalid email or password"
         )
+
+    def test_TC020_results_query_index(self):
+        schema_path = (
+            Path(__file__).resolve().parents[1]
+            / "database" / "database.sql"
+        )
+
+        schema = schema_path.read_text(encoding="utf-8")
+
+        with sqlite3.connect(
+            ":memory:", cached_statements=0
+        ) as conn:
+            conn.executescript(schema)
+
+            query = (
+                "EXPLAIN QUERY PLAN SELECT * FROM results "
+                "WHERE assessment_id = 1"
+            )
+
+            optimized_plan = conn.execute(query).fetchall()
+
+            self.assertTrue(
+                any(
+                    "idx_results_assessment_id" in row[3]
+                    for row in optimized_plan
+                )
+            )
+
+            conn.execute(
+                "DROP INDEX idx_results_assessment_id"
+            )
+
+            original_plan = conn.execute(query).fetchall()
+
+            self.assertTrue(
+                any("SCAN results" in row[3]
+                    for row in original_plan)
+            )
 
 if __name__ == "__main__":
     unittest.main()
