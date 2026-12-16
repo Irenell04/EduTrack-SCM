@@ -26,6 +26,7 @@
 | CI-014 | Automated Test Script | tests/test_edutrack.py | 1.1.0 | QA Lead | Verified |
 | CI-015 | GitHub Actions CI Pipeline | .github/workflows/ci.yml | 1.0.0 | QA Lead | Baselined |
 | CI-016 | Change Status Tracking Log | docs/ChangeLog.md | 1.0.0 | Project Manager | Created |
+| CI-017 | Requirements Traceability Matrix | docs/RTM.md | 1.0.0 | Configuration Manager | Created |
 
 ## 3. Naming Convention
 
