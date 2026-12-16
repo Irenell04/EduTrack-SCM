@@ -58,7 +58,7 @@ process.
 | CR-001 | Fix Login Authentication Bug | CI-006, CI-011, CI-014 | CI-006 retained at 1.0.0; CI-011 and CI-014 updated to 1.0.1 | PR #8, Workflow #12, 14/14 Passed | Closed |
 | CR-002 | Add PDF Export Feature | CI-001, CI-004, CI-005, CI-010, CI-011, CI-013, CI-014 | Updated to 1.1.0 | PR #10, Workflow #16 and #26 | Closed |
 | CR-003 | Optimize Database Query Performance | CI-009, CI-011, CI-014 | CI-009 updated to 1.0.1; CI-011 and CI-014 reconciled to 1.1.0 | PR #12, Workflow #18, #24 and #26 | Closed |
-| CR-004 | Allow Public Access to Student Academic Results | CI-001, CI-004, CI-005, CI-006, CI-010, CI-011, CI-013, CI-014 (Potentially affected) | No version changes | CCB rejection decision (0 Approve, 5 Reject) | Rejected - Pending Closure |
+| CR-004 | Allow Public Access to Student Academic Results | CI-001, CI-004, CI-005, CI-006, CI-010, CI-011, CI-013, CI-014 (Potentially affected) | No version changes | CCB rejection decision (0 Approve, 5 Reject) | Rejected and Closed |
 
 ### Configuration Status Update
 
@@ -69,14 +69,25 @@ process.
 - Regression Testing Result: 20/20 Passed
 - Existing Product Baseline: v1.0.0-prod (Unchanged)
 
+### Change Request Summary
+
+- Total Change Requests: 4
+- Approved: 3
+- Rejected: 1
+- Implemented: 3
+- Verified: 3
+- Closed: 4
+- Outstanding: 0
+
 CR-001, CR-002 and CR-003 have been implemented,
 verified and formally closed.
 
-CR-004 has been rejected by the Configuration
-Control Board due to high security and privacy
-risks and low expected business value.
+CR-004 has been rejected and formally closed
+due to high security and privacy risks.
 
 No configuration items were modified as a
 result of CR-004.
 
-CR-004 is pending formal closure.
+All change requests have been processed.
+The approved changes are scheduled for
+release v1.1.0.
