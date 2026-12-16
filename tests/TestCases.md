@@ -7,7 +7,7 @@
 - Version: 1.1.0
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
-- Status: Combined Regression Testing Passed
+- Status: Verified - Post-Integration Testing Passed
 - Related Change Requests: CR-001, CR-002, CR-003
 
 ## Test Objective
@@ -318,6 +318,38 @@ The following limitations apply:
 - Non-functional requirements, including system
   performance, have not been fully verified.
 
+## Post-Integration Regression Testing
+
+- Related Change Requests: CR-001, CR-002, CR-003
+- Testing Date: 16 December 2026
+- Branch: develop
+- Pull Request: #12
+- Workflow Run: #26
+- Testing Method: Automated Regression Testing
+
+| Testing Metric | Result |
+|---|---|
+| Total Test Cases | 20 |
+| Passed | 20 |
+| Failed | 0 |
+| Pass Rate | 100% |
+| Job Duration | 11 seconds |
+| Test Execution Time | 0.010 seconds |
+| Warnings | 1 |
+| Workflow Status | Successful |
+
+### Verification Conclusion
+
+All 20 automated test cases passed successfully
+after the integration of CR-002 and CR-003 into
+the develop branch.
+
+No regression failures were detected within
+the tested prototype scope.
+
+The integrated changes are recommended for
+inclusion in release v1.1.0.
+
 ## Approval
 
 ### Product Baseline Approval
@@ -387,3 +419,31 @@ peer review.
 
 Post-integration verification remains pending.
 
+### Final Post-Integration QA Approval
+
+- Related Change Requests: CR-001, CR-002, CR-003
+- Verified By: Afiq Alias
+- Role: QA Lead
+- Verification Date: 16 December 2026
+- Branch: develop
+- Workflow Run: #26
+- Total Test Cases: 20
+- Passed: 20
+- Failed: 0
+- Pass Rate: 100%
+- Approval Status: Verified
+
+#### Final QA Conclusion
+
+All 20 automated test cases passed successfully
+following the integration of CR-002 and CR-003.
+
+The approved changes have been verified within
+the tested prototype scope.
+
+CR-002 and CR-003 are recommended for closure
+after the Configuration Manager updates the
+CI Register.
+
+The integrated changes are recommended for
+release v1.1.0.
