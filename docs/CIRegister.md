@@ -8,22 +8,22 @@
 
 ## 2. Configuration Item Register
 
-| CI ID | Configuration Item | File Path | Version | Owner | Status |
+| CI ID | Configuration Item | File Path | Version | Responsible Role | Status |
 |---|---|---|---|---|---|
-| CI-001 | Software Requirements Specification | docs/SRS.md | 1.0.0 | Lead Developer | Baselined |
-| CI-002 | Architecture Diagram | docs/Architecture.md | 1.0.0 | Architect | Baselined |
-| CI-003 | Entity Relationship Diagram | docs/ERD.md | 1.0.0 | Architect | Baselined |
-| CI-004 | UML Use Case Diagram | docs/UseCase.md | 1.0.0 | Architect | Baselined |
-| CI-005 | Software Design Document | docs/SDD.md | 1.0.0 | Architect | Baselined |
+| CI-001 | Software Requirements Specification | docs/SRS.md | 1.1.0 | Lead Developer | Verified |
+| CI-002 | Architecture Diagram | docs/Architecture.md | 1.0.0 | System/Security Architect | Baselined |
+| CI-003 | Entity Relationship Diagram | docs/ERD.md | 1.0.0 | System/Security Architect | Baselined |
+| CI-004 | UML Use Case Diagram | docs/UseCase.md | 1.1.0 | System/Security Architect | Verified |
+| CI-005 | Software Design Document | docs/SDD.md | 1.1.0 | System/Security Architect | Verified |
 | CI-006 | Authentication Module | src/login.py | 1.0.0 | Lead Developer | Verified |
 | CI-007 | Portfolio Module | src/portfolio.py | 1.0.0 | Lead Developer | Baselined |
 | CI-008 | Assessment Module | src/assessment.py | 1.0.0 | Lead Developer | Baselined |
-| CI-009 | Database Script | database/database.sql | 1.0.0 | Lead Developer | Baselined |
-| CI-010 | System Configuration | config/config.json | 1.0.0 | Lead Developer | Baselined |
-| CI-011 | Test Cases and Results | tests/TestCases.md | 1.0.1 | QA Lead | Verified |
+| CI-009 | Database Script | database/database.sql | 1.0.1 | Lead Developer | Verified |
+| CI-010 | System Configuration | config/config.json | 1.1.0 | Lead Developer | Verified |
+| CI-011 | Test Cases and Results | tests/TestCases.md | 1.1.0 | QA Lead | Verified |
 | CI-012 | Release Notes | releases/ReleaseNotes.md | 1.0.0 | Configuration Manager | Baselined |
-| CI-013 | Academic Results Module | src/results.py | 1.0.0 | Lead Developer | Baselined |
-| CI-014 | Automated Test Script | tests/test_edutrack.py | 1.0.1 | QA Lead | Verified |
+| CI-013 | Academic Results Module | src/results.py | 1.1.0 | Lead Developer | Verified |
+| CI-014 | Automated Test Script | tests/test_edutrack.py | 1.1.0 | QA Lead | Verified |
 | CI-015 | GitHub Actions CI Pipeline | .github/workflows/ci.yml | 1.0.0 | QA Lead | Baselined |
 
 ## 3. Naming Convention
@@ -53,6 +53,25 @@ process.
 
 ## Configuration Change History
 
-| CR ID | Affected CIs | Description | Status |
-|---|---|---|---|
-| CR-001 | CI-006, CI-011, CI-014 | Simulated authentication defect correction and additional regression tests | Verified |
+| CR ID | Change Description | Affected CIs | Version Changes | Verification Evidence | Status |
+|---|---|---|---|---|---|
+| CR-001 | Fix Login Authentication Bug | CI-006, CI-011, CI-014 | CI-006 retained at 1.0.0; CI-011 and CI-014 updated to 1.0.1 | PR #8, Workflow #12, 14/14 Passed | Closed |
+| CR-002 | Add PDF Export Feature | CI-001, CI-004, CI-005, CI-010, CI-011, CI-013, CI-014 | Updated to 1.1.0 | PR #10, Workflow #16 and #26 | Verified - Pending Closure |
+| CR-003 | Optimize Database Query Performance | CI-009, CI-011, CI-014 | CI-009 updated to 1.0.1; CI-011 and CI-014 reconciled to 1.1.0 | PR #12, Workflow #18, #24 and #26 | Verified - Pending Closure |
+
+### Configuration Status Update
+
+- Update Date: 16 December 2026
+- Updated By: Configuration Manager
+- Target Release: v1.1.0
+- Latest Verification: Workflow #26
+- Regression Testing Result: 20/20 Passed
+- Existing Product Baseline: v1.0.0-prod (Unchanged)
+
+CR-002 and CR-003 have been successfully
+integrated and verified in the develop branch.
+
+All affected configuration items have been
+updated in the CI Register.
+
+Both change requests are pending formal closure.
