@@ -7,7 +7,7 @@
 - Version: 1.1.0
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
-- Status: Pending Integration Testing
+- Status: Combined Regression Testing Passed
 - Related Change Requests: CR-001, CR-002, CR-003
 
 ## Test Objective
@@ -148,12 +148,22 @@ been measured.
 | CR-001 Test Cases | 2 |
 | CR-002 Test Cases | 5 |
 | CR-003 Test Cases | 1 |
-| Passed | Pending |
-| Failed | Pending |
-| Pass Rate | Pending |
-| Workflow Run | Pending |
-| Testing Date | Pending |
-| Overall Status | Pending Integration Testing |
+| Passed | 20 |
+| Failed | 0 |
+| Pass Rate | 100% |
+| Workflow Run | #24 |
+| Pull Request | #12 |
+| Testing Date | 16 December 2026 |
+| Overall Status | Passed |
+
+All 20 automated test cases passed successfully
+following the merge conflict resolution.
+
+No regression failures were detected within
+the tested prototype scope.
+
+Both CR-002 and CR-003 modifications were
+successfully retained.
 
 ## Automated Testing Evidence — Product Baseline
 
@@ -218,30 +228,72 @@ index verification.
 
 - Testing Platform: GitHub Actions
 - Workflow Name: EduTrack CI Pipeline
+- Source Branch: feature/CR-003-db-optimization
+- Target Branch: develop
 - Pull Request: #12
-- Workflow Run: Pending
+- Workflow Run: #24
+- Execution Date: 16 December 2026
 - Total Test Cases: 20
-- Workflow Status: Pending
+- Passed: 20
+- Failed: 0
+- Pass Rate: 100%
+- Job Duration: 5 seconds
+- Test Execution Time: 0.004 seconds
+- Workflow Status: Successful
+- Annotations: 1 warning (Node.js 20 deprecation
+- Warning Impact: No observed impact on test execution.
+- Evidence: GitHub Actions Workflow Run #24
+
+The automated testing pipeline successfully executed
+all 20 test cases following merge conflict resolution.
+
+The results confirm that the automated test cases
+for CR-001, CR-002 and CR-003 were retained.
+
+No regression failures were detected within
+the tested prototype scope.
 
 ## Merge Conflict Resolution
 
 - Related Change Requests: CR-002 and CR-003
 - Pull Request: #12
-- Conflicting Files:
-  - tests/TestCases.md
-  - tests/test_edutrack.py
+- Resolved By: Lead Developer
+- Resolution Date: 16 December 2026
+- Resolution Method: Manual Merge Conflict Resolution
+- Tool: GitHub Web Conflict Editor
 
-Both change requests independently modified the
-testing documentation and automated test script.
+### Conflicting Configuration Items
 
-The proposed resolution combines the changes
-from both branches and reconciles the CI version
-to 1.1.0.
+| CI ID | File | Conflict |
+|---|---|---|
+| CI-011 | tests/TestCases.md | Document version, test cases and testing evidence |
+| CI-014 | tests/test_edutrack.py | Version information and automated test cases |
 
-All test cases TC001–TC020 are retained.
+### Resolution Actions
 
-Final verification is pending successful execution
-of the combined automated test suite.
+- Reconciled both CI versions to 1.1.0.
+- Retained all related Change Request references.
+- Preserved PDF export test cases TC015-TC019.
+- Preserved database optimization test case TC020.
+- Retained historical testing evidence.
+- Removed all merge conflict markers.
+- Committed the resolved files to the feature branch.
+
+### Verification Results
+
+- Workflow Run: #24
+- Total Test Cases: 20
+- Passed: 20
+- Failed: 0
+- Pass Rate: 100%
+- Conflict Resolution Status: Successfully Resolved
+
+The combined regression testing confirmed that
+both sets of modifications were retained without
+any detected regression failures.
+
+Final verification on the develop branch remains
+pending until Pull Request #12 is merged.
 
 ## Testing Limitations
 
@@ -304,10 +356,34 @@ The following limitations apply:
 ### Combined Integration Approval
 
 - Related Change Requests: CR-001, CR-002, CR-003
-- Tested By: Pending
-- Testing Date: Pending
+- Tested By: Afiq Alias
+- Role: QA Lead
+- Testing Date: 16 December 2026
+- Workflow Run: #24
+- Pull Request: #12
 - Total Test Cases: 20
-- Test Result: Pending
-- QA Recommendation: Pending
-- Approval Status: Pending
+- Passed: 20
+- Failed: 0
+- Pass Rate: 100%
+- Test Result: Passed
+- QA Recommendation: Recommended for Integration
+- Approval Status: QA Verified (Pre-integration)
+
+#### QA Conclusion
+
+All 20 automated test cases passed successfully
+following the merge conflict resolution.
+
+The automated testing confirmed that the
+authentication, PDF export and database
+optimization test cases were retained.
+
+No regression failures were detected within
+the tested prototype scope.
+
+The changes are recommended for integration
+into the develop branch, subject to final
+peer review.
+
+Post-integration verification remains pending.
 
