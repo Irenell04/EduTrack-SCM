@@ -4,7 +4,7 @@
 
 - CI ID: CI-005
 - Configuration Item: Software Design Document
-- Version: 1.0.0
+- Version: 1.1.0
 - Status: Approved
 - Responsible Role: System / Security Architect
 
@@ -20,8 +20,9 @@ Specification (CI-001).
 ### 1.2 Scope
 
 The system supports user authentication, student
-portfolio management, lecturer assessment management
-and academic results viewing.
+portfolio management, lecturer assessment management,
+academic results viewing and PDF export of personal
+academic results.
 
 ## 2. System Architecture
 
@@ -68,8 +69,13 @@ Related requirement: FR004.
 - Retrieves academic results for students.
 - Displays assessment marks and feedback.
 - Restricts access to the student's own results.
+- Allows authenticated students to export their own
+  academic results as a PDF document.
+- Verifies user role and record ownership before
+  generating the PDF.
+- Prevents unauthorized export of other students' results.
 
-Related requirement: FR005.
+Related requirements: FR005, FR006.
 
 ## 4. Database Design
 
@@ -94,7 +100,7 @@ The proposed system includes the following interfaces:
 - Portfolio Management Page
 - Lecturer Dashboard
 - Assessment Management Page
-- Academic Results Page
+- Academic Results Page with PDF Export button
 
 The interfaces should be simple, consistent and
 user-friendly.
@@ -112,6 +118,8 @@ The following security controls are proposed:
 - Secure session management.
 - Ownership verification for personal records.
 - Protection against unauthorized access.
+- Authorization and ownership verification before PDF export.
+- Prevention of unauthorized export of academic results.
 
 ## 7. Non-Functional Requirement Design
 
@@ -129,7 +137,7 @@ The following security controls are proposed:
 | Authentication | src/login.py |
 | Portfolio Management | src/portfolio.py |
 | Assessment Management | src/assessment.py |
-| Results Management | src/results.py |
+| Results Management and PDF Export | src/results.py |
 | Database | database/database.sql |
 | System Configuration | config/config.json |
 
@@ -142,9 +150,13 @@ The following security controls are proposed:
 | FR003 | Portfolio Management | src/portfolio.py |
 | FR004 | Assessment Management | src/assessment.py |
 | FR005 | Results Management | src/results.py |
+| FR006 | Results Management and PDF Export | src/results.py |
 
-## 10. Approval
+## Approval
 
-- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approval date: 11/12/2026
+- Reviewed By: System/Security Architect
+- Approved By: Project Manager
+- Approval Date: 16 December 2026
+- Approval Status: Approved
+- Related Change Request: CR-002
+- Approval Evidence: Pull Request #10
