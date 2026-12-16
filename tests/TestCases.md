@@ -3,10 +3,11 @@
 ## Document Information
 
 - CI ID: CI-011
-- Version: 1.0.1
+- Version: 1.0.2
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
-- Status: Executed
+- Status: Pending Regression Testing
+- Related Change Requests: CR-001, CR-003
 
 ## Test Objective
 
@@ -32,6 +33,7 @@ establishing the Product Baseline.
 | TC012 | FR005 | View results for unknown student ID | No results found | Passed |
 | TC013 | FR001 | Login with valid credentials | Login successful| Passed |
 | TC014 | FR001 | Login with incorrect uppercase password | Invalid email or password| Passed |
+| TC020 | CR-003 | Verify database query optimization | Execute the database script and compare query execution plans with and without the index. | Query uses the index when available and performs a table scan without it. | Pending |
 
 ## Regression Testing Summary
 
@@ -51,6 +53,32 @@ Additional authentication regression tests were executed successfully in workflo
 
 **QA Status:** Passed - Recommended for integration.
 
+## Regression Testing Summary — CR-003
+
+| Item | Result |
+|---|---|
+| Related Change Request | CR-003 |
+| Total Test Cases | 15 |
+| Passed | Pending |
+| Failed | Pending |
+| Pass Rate | Pending |
+| Testing Method | Automated Regression Testing |
+| Testing Tool | GitHub Actions and Python unittest |
+| Workflow Run | Pending |
+| Testing Date | Pending |
+| Tested By | QA Lead |
+| Overall Status | Pending |
+
+## Database Optimization Verification — CR-003
+
+| Verification Item | Expected Result | Actual Result |
+|---|---|---|
+| Database Script Execution | Successful execution | Pending |
+| Database Index Creation | Index created successfully | Pending |
+| Query Plan Without Index | Full table scan | Pending |
+| Query Plan With Index | Uses idx_results_assessment_id | Pending |
+| Regression Testing | All 15 test cases pass | Pending |
+
 ## Automated Testing Evidence
 
 - Tool: GitHub Actions
@@ -60,6 +88,17 @@ Additional authentication regression tests were executed successfully in workflo
 - Commit: 811b887
 - Execution Duration: 9 seconds
 - Pipeline Status: Success
+
+## Automated Testing Evidence — CR-003
+
+- Testing Platform: GitHub Actions
+- Workflow Name: EduTrack CI Pipeline
+- Workflow Run: Pending
+- Commit ID: Pending
+- Execution Date: Pending
+- Total Test Cases: 15
+- Workflow Status: Pending
+- Evidence: Pending
 
 ## Testing Limitations
 
@@ -74,3 +113,12 @@ requirements have not been verified.
 - Test Date: 11 December 2026
 - QA Status: Approved for Product Baseline
   within the tested simulation scope.
+
+## QA Approval — CR-003
+
+- Tested By: Pending
+- Role: QA Lead
+- Testing Date: Pending
+- Test Result: Pending
+- QA Recommendation: Pending
+- Approval Status: Pending
