@@ -6,7 +6,7 @@
 - Version: 1.1.0
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
-- Status: Pending Regression Testing
+- Status: Executed
 - Related Change Requests: CR-001, CR-002
 
 ## Test Objective
@@ -38,11 +38,11 @@ existing system functionalities.
 | TC012 | FR005 | View results for unknown student ID | No results found | Passed |
 | TC013 | FR001 | Login with valid credentials | Login successful| Passed |
 | TC014 | FR001 | Login with incorrect uppercase password | Invalid email or password| Passed |
-| TC015 | FR006 | Export own academic results | PDF generated successfully with correct student results | Pending |
-| TC016 | FR006 | Export another student's academic results | Access denied | Pending |
-| TC017 | FR006 | Simulated unauthenticated user requests PDF export | Access denied | Pending |
-| TC018 | FR006 | Lecturer requests PDF export | Access denied | Pending |
-| TC019 | FR006 | Export without existing academic results | No results found | Pending |
+| TC015 | FR006 | Export own academic results | PDF generated successfully with correct student results | Passed |
+| TC016 | FR006 | Export another student's academic results | Access denied | Passed |
+| TC017 | FR006 | Simulated unauthenticated user requests PDF export | Access denied | Passed |
+| TC018 | FR006 | Lecturer requests PDF export | Access denied | Passed |
+| TC019 | FR006 | Export without existing academic results | No results found | Passed |
 
 ## Regression Testing Summary - CR-001
 
@@ -69,19 +69,22 @@ Additional authentication regression tests were executed successfully in workflo
 - Total Test Cases: 19
 - Existing Regression Test Cases: 14
 - New PDF Export Test Cases: 5
-- Passed: Pending
-- Failed: Pending
-- Pass Rate: Pending
+- Passed: 19
+- Failed: 0
+- Pass Rate: 100%
 - Testing Tool: GitHub Actions and Python unittest
-- Workflow Run: Pending
-- Testing Date: Pending
-- Tested By: QA Lead
+- Workflow Run: #16
+- Pull Request: #10
+- Testing Date: 16 December 2026
+- Tested By: Afiq Alias
 
-Regression testing will verify the existing system
-functionalities and the new PDF export functionality
-introduced through CR-002.
+All 19 automated test cases were executed successfully.
+The five new PDF export test cases passed, and no
+regression failures were detected in the existing
+14 test cases.
 
-**QA Status:** Pending verification.
+**QA Status:** Passed - Recommended for integration
+within the tested simulation scope.
 
 ## Automated Testing Evidence - Product Baseline
 
@@ -99,11 +102,23 @@ introduced through CR-002.
 - Workflow: EduTrack CI Pipeline
 - Source Branch: feature/CR-002-pdf-export
 - Target Branch: develop
-- Workflow Run: Pending
-- Commit: Pending
-- Execution Duration: Pending
-- Pipeline Status: Pending
+- Pull Request: #10
+- Workflow Run: #16
+- Commit: 7bbd501
+- Job Duration: 6 seconds
+- Test Execution Time: 0.001 seconds
+- Pipeline Status: Success
 - Total Test Cases: 19
+- Passed: 19
+- Failed: 0
+- Pass Rate: 100%
+- Testing Date: 16 December 2026
+
+All automated regression tests and new PDF export
+tests were executed successfully.
+
+One workflow warning was reported, but it did not
+cause any automated test failures.
 
 ## Testing Limitations
 
@@ -136,7 +151,12 @@ The following limitations apply:
 ### CR-002 Approval
 
 - Related Change Request: CR-002
-- Tested by: Pending
-- Test Date: Pending
-- QA Status: Pending verification
-- Integration Recommendation: Pending
+- Tested by: Afiq Alias (QA Lead)
+- Test Date: 16 December 2026
+- Workflow Run: #16
+- Total Test Cases: 19
+- Passed: 19
+- Failed: 0
+- QA Status: Passed
+- Integration Recommendation: Recommended for integration
+  within the tested simulation scope.
