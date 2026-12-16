@@ -6,7 +6,7 @@
 - Version: 1.0.2
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
-- Status: Pending Regression Testing
+- Status: Executed
 - Related Change Requests: CR-001, CR-003
 
 ## Test Objective
@@ -33,7 +33,7 @@ establishing the Product Baseline.
 | TC012 | FR005 | View results for unknown student ID | No results found | Passed |
 | TC013 | FR001 | Login with valid credentials | Login successful| Passed |
 | TC014 | FR001 | Login with incorrect uppercase password | Invalid email or password| Passed |
-| TC020 | CR-003 | Verify database query optimization | Execute the database script and compare query execution plans with and without the index. | Query uses the index when available and performs a table scan without it. | Pending |
+| TC020 | CR-003 | Verify database query optimization | Execute the database script and compare query execution plans with and without the index. | Query uses the index when available and performs a table scan without it. | Passed |
 
 ## Regression Testing Summary
 
@@ -59,25 +59,38 @@ Additional authentication regression tests were executed successfully in workflo
 |---|---|
 | Related Change Request | CR-003 |
 | Total Test Cases | 15 |
-| Passed | Pending |
-| Failed | Pending |
-| Pass Rate | Pending |
+| Passed | 15 |
+| Failed | 0 |
+| Pass Rate | 100% |
 | Testing Method | Automated Regression Testing |
 | Testing Tool | GitHub Actions and Python unittest |
-| Workflow Run | Pending |
-| Testing Date | Pending |
+| Workflow Run | #18 |
+| Testing Date | 16 December 2026 |
 | Tested By | QA Lead |
-| Overall Status | Pending |
+| Overall Status | Passed |
 
 ## Database Optimization Verification — CR-003
 
 | Verification Item | Expected Result | Actual Result |
 |---|---|---|
-| Database Script Execution | Successful execution | Pending |
-| Database Index Creation | Index created successfully | Pending |
-| Query Plan Without Index | Full table scan | Pending |
-| Query Plan With Index | Uses idx_results_assessment_id | Pending |
-| Regression Testing | All 15 test cases pass | Pending |
+| Database Script Execution | Successful execution | Passed |
+| Database Index Creation | Index created successfully | Passed |
+| Query Plan Without Index | Full table scan | Passed - SCAN results |
+| Query Plan With Index | Uses idx_results_assessment_id | Passed - Index used |
+| Regression Testing | All 15 test cases pass | Passed - 15/15 |
+
+## Verification Conclusion
+
+The automated test TC020 successfully verified that
+the database query uses the newly created index.
+
+Without the index, the query performs a table scan.
+
+All 15 automated test cases passed successfully
+in GitHub Actions Workflow Run #18.
+
+Actual database response-time improvement has not
+been measured.
 
 ## Automated Testing Evidence
 
@@ -93,12 +106,22 @@ Additional authentication regression tests were executed successfully in workflo
 
 - Testing Platform: GitHub Actions
 - Workflow Name: EduTrack CI Pipeline
-- Workflow Run: Pending
-- Commit ID: Pending
-- Execution Date: Pending
+- Workflow Run: #18
+- Execution Date: 16 December 2026
 - Total Test Cases: 15
-- Workflow Status: Pending
-- Evidence: Pending
+- Passed: 15
+- Failed: 0
+- Pass Rate: 100%
+- Job Duration: 5 seconds
+- Test Execution Time: 0.038 seconds
+- Workflow Status: Successful
+- Annotations: 1 warning (Node.js 20 deprecation)
+- Warning Impact: No observed impact on test execution. 
+- Evidence: GitHub Actions Workflow Run #18
+
+The automated testing pipeline successfully executed
+all 15 test cases, including TC020 for database
+index verification.
 
 ## Testing Limitations
 
