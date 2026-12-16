@@ -13,7 +13,7 @@
 | Report Date | 16 December 2026 |
 | Previous Product Baseline | v1.0.0-prod |
 | Target Release | v1.1.0 |
-| Document Status | Draft |
+| Document Status | Reviewed - Pending Management Approval |
 
 ## 2.0 Introduction and Purpose
 
@@ -592,18 +592,22 @@ review and management approval.
 
 | Role | Responsibility | Status |
 |---|---|---|
-| Configuration Manager | Prepare and verify configuration records | Pending |
-| Lead Developer | Confirm implementation and integration records | Pending |
-| QA Lead | Confirm testing and verification evidence | Pending |
-| System/Security Architect | Confirm technical and security evaluation | Pending |
-| Project Manager | Final report and release approval | Pending |
+| Configuration Manager | Prepare and verify configuration records | Reviewed |
+| Lead Developer | Confirm implementation and integration records | Reviewed |
+| QA Lead | Confirm testing and verification evidence | Reviewed |
+| System/Security Architect | Confirm technical and security evaluation | Reviewed |
+| Project Manager | Final report and release approval | Pending Approval |
+
+### 10.4 Final Approval Record
 
 ### 10.4 Final Approval Record
 
 - Prepared By: Configuration Manager
-- Reviewed By: Pending
+- Reviewed By: Configuration Manager, Lead Developer,
+  QA Lead and System/Security Architect
+- Review Date: 16 December 2026
 - Approved By: Pending
 - Approval Date: Pending
 - Document Version: 1.1.0
-- Document Status: Draft
+- Document Status: Reviewed - Pending Management Approval
 - Target Release: v1.1.0
