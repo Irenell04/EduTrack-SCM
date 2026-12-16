@@ -75,7 +75,7 @@ release v1.1.0.
 | CI-009 | Database Script | database/database.sql | 1.0.1 | Lead Developer | Verified |
 | CI-010 | System Configuration | config/config.json | 1.1.0 | Lead Developer | Verified |
 | CI-011 | Test Cases and Results | tests/TestCases.md | 1.1.0 | QA Lead | Verified |
-| CI-012 | Release Notes | releases/ReleaseNotes.md | 1.0.0 | Configuration Manager | Baselined |
+| CI-012 | Release Notes | releases/ReleaseNotes.md | 1.1.0 | Configuration Manager | Pending Approval |
 | CI-013 | Academic Results Module | src/results.py | 1.1.0 | Lead Developer | Verified |
 | CI-014 | Automated Test Script | tests/test_edutrack.py | 1.1.0 | QA Lead | Verified |
 | CI-015 | GitHub Actions CI Pipeline | .github/workflows/ci.yml | 1.0.0 | QA Lead | Baselined |
@@ -87,10 +87,11 @@ release v1.1.0.
 
 | Status | Total |
 |---|---|
-| Baselined | 6 |
+| Baselined | 5 |
 | Verified | 9 |
 | Created | 2 |
 | Draft | 1 |
+| Pending Approval | 1 |
 | Total Configuration Items | 18 |
 
 ### 3.3 Configuration Control
@@ -499,8 +500,8 @@ release v1.1.0.
 | Automated Regression Testing | 20/20 Passed |
 | Change Status Tracking Log | Completed |
 | Requirements Traceability Matrix | Completed |
-| Final CI Register Update | Pending |
-| Updated Release Notes | Pending |
+| CI Register Synchronization | Completed |
+| Updated Release Notes | Completed - Pending Approval |
 | CSA Report Approval | Pending |
 | Final Release Integration | Pending |
 | Release Tag v1.1.0 | Pending |
