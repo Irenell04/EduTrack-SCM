@@ -5,8 +5,7 @@
 - Project: EduTrack
 - Configuration Item ID: CI-001
 - Version: 1.1.0
-- Status: Revised — Pending Review
-
+- Status: Approved
 ## 1. Introduction
 
 EduTrack is a Student Portfolio and Assessment
@@ -48,11 +47,14 @@ assessments and academic results.
 - NFR-004: The system shall restrict access
   according to user roles.
 
-## 5. Approval
+## Approval
 
-- Reviewed by: Project Manager
-- Approved by: Project Manager
-- Approval date: 09/12/2026
+- Reviewed By: System/Security Architect
+- Approved By: Project Manager
+- Approval Date: 16 December 2026
+- Approval Status: Approved
+- Related Change Request: CR-002
+- Approval Evidence: Pull Request #10
 
 ## Revision History
 
