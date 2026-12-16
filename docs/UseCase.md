@@ -4,8 +4,8 @@
 
 - CI ID: CI-004
 - Configuration Item: UML Use Case Diagram
-- Version: 1.0.0
-- Status: Approved
+- Version: 1.1.0
+- Status: Revised - Pending Review
 - Responsible Role: System / Security Architect
 
 ## 1. Overview
@@ -31,6 +31,7 @@ flowchart LR
         UC05([Create Assessment])
         UC06([Update Assessment])
         UC07([View Results])
+        UC08([Export Academic Results PDF])
     end
 
     S --- UC01
@@ -38,6 +39,7 @@ flowchart LR
     S --- UC03
     S --- UC04
     S --- UC07
+    S --- UC08
 
     L --- UC01
     L --- UC02
@@ -49,7 +51,7 @@ flowchart LR
 
 | Actor | Description |
 |---|---|
-| Student | Manages personal portfolios and views academic results. |
+| Student | Manages personal portfolios, views academic results and exports academic results in PDF format. |
 | Lecturer | Creates and updates assessments. |
 
 ## 4. Use Case Description
@@ -63,6 +65,7 @@ flowchart LR
 | UC005 | Create Assessment | Lecturer | Create a new assessment. |
 | UC006 | Update Assessment | Lecturer | Modify an existing authorized assessment. |
 | UC007 | View Results | Student | View personal academic results. |
+| UC008 | Export Academic Results (PDF) | Student | Export personal academic results as a PDF document. |
 
 ## 5. Requirement Traceability
 
@@ -73,18 +76,20 @@ flowchart LR
 | FR003 | UC003, UC004 |
 | FR004 | UC005, UC006 |
 | FR005 | UC007 |
+| FR006 | UC008 |
 
 ## 6. Security Considerations
 
 - Users must be authenticated before accessing
   protected system functions.
 - Students can only manage their own portfolios.
-- Students can only view their own results.
+- Students can only view and export their own academic results.
 - Only authorized lecturers can manage assessments.
 - Logout must terminate the authenticated session.
 
 ## 7. Approval
 
-- Reviewed by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approved by: QA Lead, Project Manager, Configuration Manager, Lead Developer
-- Approval date: 11/12/2026
+- Reviewed by: Pending review
+- Approved by: Pending approval
+- Approval date: Pending
+- Related Change Request: CR-002
