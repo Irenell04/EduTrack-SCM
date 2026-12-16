@@ -114,6 +114,17 @@ class TestEduTrack(unittest.TestCase):
             "No results found"
         )
 
+    def test_TC013_valid_lecturer_login(self):
+        self.assertEqual(
+            login("lecturer@example.com", "lecturer123"),
+            "Login successful"
+        )
+
+    def test_TC014_case_sensitive_password(self):
+        self.assertEqual(
+            login("student@example.com", "STUDENT123"),
+            "Invalid email or password"
+        )
 
 if __name__ == "__main__":
     unittest.main()

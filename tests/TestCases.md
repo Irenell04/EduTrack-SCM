@@ -3,7 +3,7 @@
 ## Document Information
 
 - CI ID: CI-011
-- Version: 1.0.0
+- Version: 1.0.1
 - Responsible Role: QA Lead
 - Testing Environment: Controlled Library
 - Status: Executed
@@ -30,14 +30,26 @@ establishing the Product Baseline.
 | TC010 | FR004 | Update another lecturer's assessment | Access denied | Passed |
 | TC011 | FR005 | View existing student results | Matching results returned | Passed |
 | TC012 | FR005 | View results for unknown student ID | No results found | Passed |
+| TC013 | FR001 | Login with valid credentials | Login successful| Passed |
+| TC014 | FR001 | Login with incorrect uppercase password | Invalid email or password| Passed |
 
-## Test Summary
+## Regression Testing Summary
 
-- Total Test Cases: 12
-- Passed: 12
+- Change Request: CR-001
+- CI Version: 1.0.1
+- Total Test Cases: 14
+- Passed: 14
 - Failed: 0
-- Not Executed: 0
 - Pass Rate: 100%
+- Testing Tool: GitHub Actions and Phyton unittest
+- Workflow Run: #12
+- Testing Date: 11 December 2026
+- Tested By: Afiq Alias
+
+The simulated authentication defect was detected in workflow #10 and corrected in workflow #11.
+Additional authentication regression tests were executed successfully in workflow #12.
+
+**QA Status:** Passed - Recommended for integration.
 
 ## Automated Testing Evidence
 
