@@ -2,7 +2,7 @@
     "ci_id": "CI-010",
     "application": {
         "name": "EduTrack",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "environment": "testing"
     },
     "database": {
@@ -21,6 +21,7 @@
         "authentication": true,
         "portfolio_management": true,
         "assessment_management": true,
-        "academic_results": true
+        "academic_results": true,
+        "pdf_export": true
     }
 }

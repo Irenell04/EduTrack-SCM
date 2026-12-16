@@ -1,8 +1,8 @@
 # Project: EduTrack
 # CI ID: CI-014
-# Version: 1.0.2
-# Change Request: CR-001, CR-003
+# Version: 1.1.0
 # Responsible Role: QA Lead
+# Change Request: CR-001, CR-002, CR-003
 
 import unittest
 import sqlite3
@@ -19,7 +19,7 @@ from src.assessment import (
     update_assessment,
     assessments
 )
-from src.results import view_results
+from src.results import view_results, export_results_pdf
 
 
 class TestEduTrack(unittest.TestCase):
@@ -167,5 +167,44 @@ class TestEduTrack(unittest.TestCase):
                     for row in original_plan)
             )
 
+    # TC015 - Export own academic results
+    def test_TC015_export_own_results(self):
+        pdf = export_results_pdf(1, 1, "Student")
+
+        self.assertIsInstance(pdf, bytes)
+        self.assertTrue(pdf.startswith(b"%PDF-1.4"))
+        self.assertTrue(pdf.rstrip().endswith(b"%%EOF"))
+        self.assertIn(b"Student ID: 1", pdf)
+        self.assertIn(b"Marks: 85", pdf)
+        self.assertNotIn(b"Marks: 75", pdf)
+
+    # TC016 - Unauthorized export of another student's results
+    def test_TC016_unauthorized_pdf_export(self):
+        self.assertEqual(
+            export_results_pdf(1, 2, "Student"),
+            "Access denied"
+        )
+
+    # TC017 - Unauthenticated user export
+    def test_TC017_unauthenticated_pdf_export(self):
+        self.assertEqual(
+            export_results_pdf(None, 1, None),
+            "Access denied"
+        )
+
+    # TC018 - Lecturer requests PDF export
+    def test_TC018_lecturer_pdf_export(self):
+        self.assertEqual(
+            export_results_pdf(1, 1, "Lecturer"),
+            "Access denied"
+        )
+
+    # TC019 - Export when no academic results exist
+    def test_TC019_export_no_results(self):
+        self.assertEqual(
+            export_results_pdf(3, 3, "Student"),
+            "No results found"
+        )
+        
 if __name__ == "__main__":
     unittest.main()
