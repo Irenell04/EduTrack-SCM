@@ -5,7 +5,7 @@
 - CI ID: CI-004
 - Configuration Item: UML Use Case Diagram
 - Version: 1.1.0
-- Status: Revised - Pending Review
+- Status: Approved
 - Responsible Role: System / Security Architect
 
 ## 1. Overview
@@ -87,9 +87,11 @@ flowchart LR
 - Only authorized lecturers can manage assessments.
 - Logout must terminate the authenticated session.
 
-## 7. Approval
+## Approval
 
-- Reviewed by: Pending review
-- Approved by: Pending approval
-- Approval date: Pending
+- Reviewed By: System/Security Architect
+- Approved By: Project Manager
+- Approval Date: 16 December 2026
+- Approval Status: Approved
 - Related Change Request: CR-002
+- Approval Evidence: Pull Request #10
