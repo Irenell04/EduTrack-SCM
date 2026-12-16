@@ -47,3 +47,11 @@ CREATE TABLE results (
         REFERENCES assessments(assessment_id),
     UNIQUE (student_id, assessment_id)
 );
+
+
+
+-- CR-003: Database Query Performance Optimization
+-- Index for academic results queries by assessment ID
+
+CREATE INDEX idx_results_assessment_id
+ON results(assessment_id);
